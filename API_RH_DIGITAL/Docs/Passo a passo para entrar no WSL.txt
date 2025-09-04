@@ -1,0 +1,7 @@
+Passo a passo para entrar no WSL
+
+1  -Abrir o PowerShell
+
+2 - Comando: wsl -d Ubuntu-22.0
+
+3 - Comando para listar os Linux disponíveis 
